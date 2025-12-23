@@ -1,0 +1,4 @@
+.env
+.uipath
+.venv
+__pycache__
